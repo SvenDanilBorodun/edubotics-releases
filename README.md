@@ -1,8 +1,9 @@
 # EduBotics – Downloads
 
 Hier stehen die Installationsdateien von **EduBotics**, der Lernplattform für
-Robotik und KI mit echten Roboterarmen. Der Quellcode von EduBotics ist nicht
-öffentlich; dieses Repository enthält nur die veröffentlichten Programmdateien.
+Robotik und KI mit echten Roboterarmen. Dieses Repository enthält nur die
+veröffentlichten Programmdateien; der Quellcode liegt unter
+[SvenDanilBorodun/Testre](https://github.com/SvenDanilBorodun/Testre).
 
 ## Installation unter Windows
 
